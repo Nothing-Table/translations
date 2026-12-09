@@ -372,7 +372,10 @@
     },
     "license": {
       "subject": "您的 nothingtable 许可证",
-      "intro": "这是您的 nothingtable 许可证。",
+      "intro": "感谢您使用 nothingtable！这是您的许可证。",
+      "subscriptionIntro": "感谢您选择 nothingtable Pro，这对我来说真的很重要。这是您的许可证。",
+      "help": "如有任何不清楚或无法正常使用的地方，直接回复这封邮件即可。每一封邮件我都会亲自阅读。",
+      "signoff": "再次感谢！",
       "key": "许可证密钥：",
       "details": "{plan}，最多 {maxDevices} 台设备，{expiry}。",
       "perpetual": "永久有效",
@@ -381,7 +384,7 @@
       "download": "下载 nothingtable：",
       "manage": "查看您的许可证和设备：",
       "footer": "您收到此邮件，是因为有一个 nothingtable 许可证签发给了此地址。",
-      "subscriptionSubject": "您的 NothingTable Pro 许可证",
+      "subscriptionSubject": "欢迎使用 nothingtable Pro",
       "subscription": "此许可证随您的 Pro 订阅提供：每次付款都会延长其有效期，订阅结束时许可证也随之结束。可在许可证页面取消订阅或更换银行卡。"
     },
     "student": {

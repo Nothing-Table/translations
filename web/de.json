@@ -372,7 +372,10 @@
     },
     "license": {
       "subject": "Ihre nothingtable-Lizenz",
-      "intro": "Hier ist Ihre nothingtable-Lizenz.",
+      "intro": "Danke, dass Sie nothingtable nutzen! Hier ist Ihre Lizenz.",
+      "subscriptionIntro": "Vielen Dank, dass Sie sich für nothingtable Pro entschieden haben – das bedeutet mir wirklich viel. Hier ist Ihre Lizenz.",
+      "help": "Wenn etwas unklar ist oder nicht funktioniert, antworten Sie einfach auf diese E-Mail. Ich lese jede Nachricht selbst.",
+      "signoff": "Nochmals vielen Dank",
       "key": "Lizenzschlüssel:",
       "details": "{plan}, Gerätelimit: {maxDevices}, {expiry}.",
       "perpetual": "ohne Ablaufdatum",
@@ -381,7 +384,7 @@
       "download": "nothingtable herunterladen:",
       "manage": "Ihre Lizenz und Geräte ansehen:",
       "footer": "Sie erhalten diese E-Mail, weil für diese Adresse eine nothingtable-Lizenz ausgestellt wurde.",
-      "subscriptionSubject": "Ihre Lizenz für NothingTable Pro",
+      "subscriptionSubject": "Willkommen bei nothingtable Pro",
       "subscription": "Diese Lizenz gehört zu Ihrem Pro-Abo: Jede Zahlung verlängert sie, und sie endet, wenn das Abo endet. Kündigen oder die Karte ändern können Sie über die Lizenzseite."
     },
     "student": {

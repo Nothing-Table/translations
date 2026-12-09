@@ -372,7 +372,10 @@
     },
     "license": {
       "subject": "Twoja licencja nothingtable",
-      "intro": "Oto twoja licencja nothingtable.",
+      "intro": "Dziękuję, że korzystasz z nothingtable! Oto twoja licencja.",
+      "subscriptionIntro": "Dziękuję za wybór nothingtable Pro – naprawdę wiele to dla mnie znaczy. Oto twoja licencja.",
+      "help": "Jeśli coś jest niejasne albo nie działa, po prostu odpowiedz na tę wiadomość. Każdą odpowiedź czytam osobiście.",
+      "signoff": "Jeszcze raz dziękuję",
       "key": "Klucz licencyjny:",
       "details": "{plan}, liczba urządzeń: do {maxDevices}, {expiry}.",
       "perpetual": "bez daty ważności",
@@ -381,7 +384,7 @@
       "download": "Pobierz nothingtable:",
       "manage": "Twoja licencja i urządzenia:",
       "footer": "Otrzymujesz tę wiadomość, ponieważ na ten adres wydano licencję nothingtable.",
-      "subscriptionSubject": "Twoja licencja NothingTable Pro",
+      "subscriptionSubject": "Witaj w nothingtable Pro",
       "subscription": "Ta licencja jest częścią subskrypcji Pro: każda płatność ją przedłuża, a gdy subskrypcja się kończy, licencja również wygasa. Subskrypcję możesz anulować lub zmienić kartę na stronie licencji."
     },
     "student": {

@@ -372,7 +372,10 @@
     },
     "license": {
       "subject": "nothingtable のライセンス",
-      "intro": "nothingtable のライセンスをお届けします。",
+      "intro": "nothingtable をご利用いただきありがとうございます。ライセンスをお届けします。",
+      "subscriptionIntro": "nothingtable Pro をお選びいただき、本当にありがとうございます。とても励みになります。ライセンスをお届けします。",
+      "help": "わかりにくい点や動作しない点があれば、このメールにそのまま返信してください。いただいたメッセージは、すべて私自身が読んでいます。",
+      "signoff": "改めて、ありがとうございます。",
       "key": "ライセンスキー：",
       "details": "{plan}、最大 {maxDevices} 台のデバイス、{expiry}。",
       "perpetual": "有効期限なし",
@@ -381,7 +384,7 @@
       "download": "nothingtable のダウンロード：",
       "manage": "ライセンスとデバイスの確認：",
       "footer": "このメールは、このアドレス宛てに nothingtable のライセンスが発行されたためお送りしています。",
-      "subscriptionSubject": "NothingTable Pro のライセンス",
+      "subscriptionSubject": "nothingtable Pro へようこそ",
       "subscription": "このライセンスは Pro サブスクリプションに付属しています。お支払いのたびに有効期間が延長され、サブスクリプションが終了するとライセンスも終了します。解約やカードの変更は、ライセンスページから行えます。"
     },
     "student": {
