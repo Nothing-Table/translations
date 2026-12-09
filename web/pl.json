@@ -205,7 +205,7 @@
     "metaDescription": "Studenci dostają {percent}% zniżki na NothingTable Pro. Napisz do nas z uczelnianego adresu e-mail, a wyślemy ci kod.",
     "lead": "Jeśli studiujesz, Pro kosztuje mniej: {discount} w {plans}.",
     "apply": "Wyślij e-mail z uczelnianego adresu na {email} z tematem „{subject}”.",
-    "next": "Sprawdzamy adres i odsyłamy jednorazowy kod ważny przez {days} dni. Za rok nadal studiujesz? Napisz do nas ponownie.",
+    "next": "Sprawdzamy adres i odsyłamy jednorazowy kod ważny przez {days} dni; jeśli masz już Pro, zamiast tego naliczamy zniżkę przy twojej następnej płatności. Za rok nadal studiujesz? Napisz do nas ponownie.",
     "seePricing": "Zobacz cennik",
     "off": "Zniżka studencka jest teraz niedostępna.",
     "offHint": "Ceny Pro i bezpłatny okres próbny znajdziesz w cenniku.",
@@ -394,6 +394,15 @@
       "link": "Albo otwórz ten link:",
       "trial": "Najpierw i tak masz {days}-dniowy bezpłatny okres próbny; zniżka obowiązuje od pierwszej płatności po nim.",
       "again": "Za rok nadal studiujesz? Napisz do nas ponownie po nowy kod.",
+      "appliedSubject": "Zniżka studencka została dodana do twojej subskrypcji Pro",
+      "applied": "Dodaliśmy {discount} do twojej subskrypcji NothingTable Pro; zniżka zacznie obowiązywać przy następnej płatności, {date}.",
+      "appliedNothing": "Nie musisz nic robić.",
+      "renewal": {
+        "year": "{percent}% zniżki na rok",
+        "month": "{percent}% zniżki na miesiąc",
+        "payments": "{percent}% zniżki przy {n} płatnościach",
+        "always": "{percent}% zniżki na każdą płatność"
+      },
       "footer": "Otrzymujesz tę wiadomość, ponieważ z tego adresu poproszono nas o zniżkę studencką na nothingtable."
     }
   },

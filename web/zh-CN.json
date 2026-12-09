@@ -205,7 +205,7 @@
     "metaDescription": "学生购买 NothingTable Pro 立减 {percent}%。用学校邮箱给我们发邮件，我们会给您发送优惠码。",
     "lead": "学生购买 Pro 更优惠：选择{plans}，{discount}。",
     "apply": "请用学校邮箱发送邮件至 {email}，邮件主题为“{subject}”。",
-    "next": "我们核实邮箱地址后，会回复一个仅可使用一次、{days} 天内有效的优惠码。明年仍在读？再给我们发邮件即可。",
+    "next": "我们核实邮箱地址后，会回复一个仅可使用一次、{days} 天内有效的优惠码；如果已在使用 Pro，我们会改为在下次付款时直接抵扣。明年仍在读？再给我们发邮件即可。",
     "seePricing": "查看价格",
     "off": "学生优惠目前暂不可用。",
     "offHint": "Pro 的价格和免费试用信息请见价格页面。",
@@ -394,6 +394,15 @@
       "link": "或打开此链接：",
       "trial": "仍会先享受 {days} 天免费试用；优惠从试用结束后的首次付款开始生效。",
       "again": "明年仍在读？再给我们发邮件，即可获取新的优惠码。",
+      "appliedSubject": "学生优惠已应用到您的 Pro 订阅",
+      "applied": "我们已为您的 NothingTable Pro 订阅添加优惠：{discount}。优惠将从 {date} 的下次付款起生效。",
+      "appliedNothing": "您无需进行任何操作。",
+      "renewal": {
+        "year": "一年立减 {percent}%",
+        "month": "一个月立减 {percent}%",
+        "payments": "{n} 次付款立减 {percent}%",
+        "always": "每次付款立减 {percent}%"
+      },
       "footer": "您收到此邮件，是因为您向我们申请了 nothingtable 学生优惠。"
     }
   },

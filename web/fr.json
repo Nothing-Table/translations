@@ -205,7 +205,7 @@
     "metaDescription": "Les étudiants bénéficient de {percent} % de réduction sur NothingTable Pro. Écrivez-nous depuis l’adresse e-mail de votre établissement et nous vous enverrons un code.",
     "lead": "Si vous êtes étudiant, Pro vous coûte moins cher : {discount} avec le {plans}.",
     "apply": "Envoyez un e-mail depuis l’adresse e-mail de votre établissement à {email}, avec pour objet « {subject} ».",
-    "next": "Nous vérifions l’adresse et vous répondons avec un code à usage unique, valable {days} jours. Toujours étudiant l’an prochain ? Écrivez-nous à nouveau.",
+    "next": "Nous vérifions l’adresse et vous répondons avec un code à usage unique, valable {days} jours ; si vous avez déjà Pro, nous appliquons plutôt la réduction à votre prochain paiement. Toujours étudiant l’an prochain ? Écrivez-nous à nouveau.",
     "seePricing": "Voir les tarifs",
     "off": "La réduction étudiante n’est pas disponible pour le moment.",
     "offHint": "Les prix de Pro et son essai gratuit se trouvent sur la page des tarifs.",
@@ -394,6 +394,15 @@
       "link": "Ou ouvrez ce lien :",
       "trial": "L’essai gratuit de {days} jours passe toujours en premier ; la réduction commence avec le premier paiement qui suit.",
       "again": "Toujours étudiant l’an prochain ? Écrivez-nous à nouveau pour recevoir un nouveau code.",
+      "appliedSubject": "Votre réduction étudiante s’applique à votre abonnement Pro",
+      "applied": "Nous avons appliqué {discount} à votre abonnement NothingTable Pro ; la réduction prendra effet lors de votre prochain paiement, le {date}.",
+      "appliedNothing": "Vous n’avez rien à faire.",
+      "renewal": {
+        "year": "{percent} % de réduction sur un an",
+        "month": "{percent} % de réduction sur un mois",
+        "payments": "{percent} % de réduction sur {n} paiements",
+        "always": "{percent} % de réduction sur chaque paiement"
+      },
       "footer": "Vous recevez cet e-mail parce que vous nous avez demandé une réduction étudiante nothingtable."
     }
   },

@@ -205,7 +205,7 @@
     "metaDescription": "Students get {percent}% off NothingTable Pro. Email us from your school address and we'll send you a code.",
     "lead": "If you're a student, Pro costs less: {discount} on the {plans}.",
     "apply": "Send an email from your school email address to {email}, with the subject “{subject}”.",
-    "next": "We check the address and email you back a code that works once and is valid for {days} days. Still studying next year? Write to us again.",
+    "next": "We check the address and email you back a code that works once and is valid for {days} days; if you already have Pro, we apply the discount to your next payment instead. Still studying next year? Write to us again.",
     "seePricing": "See pricing",
     "off": "The student discount isn't available right now.",
     "offHint": "Pro's prices and its free trial are on the pricing page.",
@@ -394,6 +394,15 @@
       "link": "Or open this link:",
       "trial": "The {days}-day free trial still comes first; the discount starts with the first payment after it.",
       "again": "Still studying next year? Write to us again for a new code.",
+      "appliedSubject": "Your student discount is on your Pro subscription",
+      "applied": "We've applied {discount} to your NothingTable Pro subscription; it takes effect at your next payment on {date}.",
+      "appliedNothing": "There's nothing you need to do.",
+      "renewal": {
+        "year": "{percent}% off one year",
+        "month": "{percent}% off one month",
+        "payments": "{percent}% off {n} payments",
+        "always": "{percent}% off every payment"
+      },
       "footer": "You received this email because you asked us for a nothingtable student discount."
     }
   },

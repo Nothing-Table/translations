@@ -205,7 +205,7 @@
     "metaDescription": "Studierende erhalten {percent} % Rabatt auf NothingTable Pro. Schreiben Sie uns von der E-Mail-Adresse Ihrer Hochschule, und wir schicken Ihnen einen Code.",
     "lead": "Wenn Sie studieren, kostet Pro weniger: im {plans} {discount}.",
     "apply": "Senden Sie von der E-Mail-Adresse Ihrer Hochschule eine E-Mail mit dem Betreff „{subject}“ an {email}.",
-    "next": "Wir prüfen die Adresse und schicken Ihnen einen Code, der einmal funktioniert und {days} Tage gültig ist. Sie studieren im nächsten Jahr noch? Dann schreiben Sie uns wieder.",
+    "next": "Wir prüfen die Adresse und schicken Ihnen einen Code, der einmal funktioniert und {days} Tage gültig ist; wenn Sie Pro bereits haben, rechnen wir den Rabatt stattdessen auf Ihre nächste Zahlung an. Sie studieren im nächsten Jahr noch? Dann schreiben Sie uns wieder.",
     "seePricing": "Preise ansehen",
     "off": "Der Studentenrabatt ist zurzeit nicht verfügbar.",
     "offHint": "Die Preise von Pro und die kostenlose Testphase finden Sie auf der Preisseite.",
@@ -394,6 +394,15 @@
       "link": "Oder öffnen Sie diesen Link:",
       "trial": "Die {days}-tägige kostenlose Testphase kommt trotzdem zuerst; der Rabatt beginnt mit der ersten Zahlung danach.",
       "again": "Sie studieren im nächsten Jahr noch? Schreiben Sie uns wieder, dann erhalten Sie einen neuen Code.",
+      "appliedSubject": "Ihr Studentenrabatt gilt jetzt für Ihr Pro-Abo",
+      "applied": "Wir haben Ihrem Abo für NothingTable Pro {discount} hinzugefügt; er gilt ab Ihrer nächsten Zahlung am {date}.",
+      "appliedNothing": "Sie müssen nichts weiter tun.",
+      "renewal": {
+        "year": "{percent} % Rabatt auf ein Jahr",
+        "month": "{percent} % Rabatt auf einen Monat",
+        "payments": "{percent} % Rabatt auf {n} Zahlungen",
+        "always": "{percent} % Rabatt auf jede Zahlung"
+      },
       "footer": "Sie erhalten diese E-Mail, weil Sie bei uns einen Studentenrabatt für nothingtable angefragt haben."
     }
   },
