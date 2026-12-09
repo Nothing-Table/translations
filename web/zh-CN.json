@@ -29,7 +29,8 @@
     "copyright": "© {year} nothingtable",
     "latest": "最新版本",
     "refunds": "退款",
-    "pricing": "价格"
+    "pricing": "价格",
+    "students": "学生优惠"
   },
   "home": {
     "headline": "时刻清楚自己在哪个数据库里。",
@@ -178,8 +179,17 @@
       "payQ": "由谁收款？",
       "payA": "Paddle.com，我们的经销商和记录商户（Merchant of Record）。Paddle 负责结账、税务和发票，因此您账单上的扣款方显示为 Paddle。",
       "switchQ": "可以在年付和月付之间切换吗？",
-      "switchA": "可以。请发邮件至 hello@nothingtable.com，我们会从您的下一次付款起为您切换。"
-    }
+      "switchA": "可以。请发邮件至 hello@nothingtable.com，我们会从您的下一次付款起为您切换。",
+      "studentQ": "有学生优惠吗？",
+      "studentA": "有。持有学校邮箱的学生选择{plans}，{discount}。申请方法请见{link}。",
+      "studentLink": "学生优惠页面"
+    },
+    "studentLine": "学生选择{plans}，{discount}。",
+    "studentLink": "如何申请",
+    "codeStudent": "学生优惠：{discount}，结账时自动抵扣。",
+    "codeOtherPlan": "此学生优惠码仅适用于{plans}。",
+    "codeGeneric": "结账时将使用优惠码 {code}。",
+    "codeUsedUp": "优惠码 {code} 已无法使用：已被使用、已过期或已停用。"
   },
   "thanks": {
     "title": "您的 Pro 许可证正在发送中",
@@ -189,6 +199,28 @@
     "step3": "为需要出现在其他电脑上的连接开启“同步”。",
     "noEmail": "几分钟后仍未收到邮件？请检查垃圾邮件文件夹，或使用同一邮箱登录：许可证管理中也能找到该密钥。",
     "signIn": "登录"
+  },
+  "students": {
+    "title": "学生优惠",
+    "metaDescription": "学生购买 NothingTable Pro 立减 {percent}%。用学校邮箱给我们发邮件，我们会给您发送优惠码。",
+    "lead": "学生购买 Pro 更优惠：选择{plans}，{discount}。",
+    "apply": "请用学校邮箱发送邮件至 {email}，邮件主题为“{subject}”。",
+    "next": "我们核实邮箱地址后，会回复一个仅可使用一次、{days} 天内有效的优惠码。明年仍在读？再给我们发邮件即可。",
+    "seePricing": "查看价格",
+    "off": "学生优惠目前暂不可用。",
+    "offHint": "Pro 的价格和免费试用信息请见价格页面。",
+    "discount": {
+      "firstYear": "首年立减 {percent}%",
+      "firstMonth": "首月立减 {percent}%",
+      "firstPayment": "首次付款立减 {percent}%",
+      "payments": "前 {n} 次付款立减 {percent}%",
+      "always": "只要保持订阅，每次付款均立减 {percent}%"
+    },
+    "plans": {
+      "yearly": "年付方案",
+      "monthly": "月付方案",
+      "both": "年付或月付方案"
+    }
   },
   "promo": {
     "bandYearFirst": "Pro 首年立减 {percent}%，截至 {date}。",
@@ -351,6 +383,18 @@
       "footer": "您收到此邮件，是因为有一个 nothingtable 许可证签发给了此地址。",
       "subscriptionSubject": "您的 NothingTable Pro 许可证",
       "subscription": "此许可证随您的 Pro 订阅提供：每次付款都会延长其有效期，订阅结束时许可证也随之结束。可在许可证页面取消订阅或更换银行卡。"
+    },
+    "student": {
+      "subject": "您的 nothingtable 学生优惠",
+      "intro": "这是您的 NothingTable Pro 学生优惠。",
+      "code": "您的优惠码：",
+      "discount": "Pro {plans}：{discount}。",
+      "valid": "有效期至 {date}，限一次购买使用。",
+      "button": "使用优惠码",
+      "link": "或打开此链接：",
+      "trial": "仍会先享受 {days} 天免费试用；优惠从试用结束后的首次付款开始生效。",
+      "again": "明年仍在读？再给我们发邮件，即可获取新的优惠码。",
+      "footer": "您收到此邮件，是因为您向我们申请了 nothingtable 学生优惠。"
     }
   },
   "legal": {

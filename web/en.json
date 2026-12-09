@@ -29,7 +29,8 @@
     "copyright": "© {year} nothingtable",
     "latest": "Latest version",
     "refunds": "Refunds",
-    "pricing": "Pricing"
+    "pricing": "Pricing",
+    "students": "Student discount"
   },
   "home": {
     "headline": "Always know which database you're in.",
@@ -178,8 +179,17 @@
       "payQ": "Who takes the payment?",
       "payA": "Paddle.com, our reseller and merchant of record. Paddle handles the checkout, tax and invoices, so the charge on your statement comes from Paddle.",
       "switchQ": "Can I switch between yearly and monthly?",
-      "switchA": "Yes. Write to hello@nothingtable.com and we'll move you over from your next payment."
-    }
+      "switchA": "Yes. Write to hello@nothingtable.com and we'll move you over from your next payment.",
+      "studentQ": "Is there a student discount?",
+      "studentA": "Yes, for students with a school email address: {discount} on the {plans}. {link} explains how to apply.",
+      "studentLink": "The student discount page"
+    },
+    "studentLine": "Students get {discount} on the {plans}.",
+    "studentLink": "How to apply",
+    "codeStudent": "Student discount: {discount}, applied at checkout.",
+    "codeOtherPlan": "Your student code is for the {plans}.",
+    "codeGeneric": "Code {code} will be applied at checkout.",
+    "codeUsedUp": "Code {code} can't be used any more: it was used, it expired or it was withdrawn."
   },
   "thanks": {
     "title": "Your Pro license is on its way",
@@ -189,6 +199,28 @@
     "step3": "Turn on Sync for the connections you want on your other computers.",
     "noEmail": "No email after a few minutes? Check your spam folder, or sign in with the same address: the key is in the license manager too.",
     "signIn": "Sign in"
+  },
+  "students": {
+    "title": "Student discount",
+    "metaDescription": "Students get {percent}% off NothingTable Pro. Email us from your school address and we'll send you a code.",
+    "lead": "If you're a student, Pro costs less: {discount} on the {plans}.",
+    "apply": "Send an email from your school email address to {email}, with the subject “{subject}”.",
+    "next": "We check the address and email you back a code that works once and is valid for {days} days. Still studying next year? Write to us again.",
+    "seePricing": "See pricing",
+    "off": "The student discount isn't available right now.",
+    "offHint": "Pro's prices and its free trial are on the pricing page.",
+    "discount": {
+      "firstYear": "{percent}% off the first year",
+      "firstMonth": "{percent}% off the first month",
+      "firstPayment": "{percent}% off the first payment",
+      "payments": "{percent}% off the first {n} payments",
+      "always": "{percent}% off every payment, for as long as you keep Pro"
+    },
+    "plans": {
+      "yearly": "yearly plan",
+      "monthly": "monthly plan",
+      "both": "yearly or monthly plan"
+    }
   },
   "promo": {
     "bandYearFirst": "{percent}% off the first year of Pro, until {date}.",
@@ -351,6 +383,18 @@
       "footer": "You received this email because a nothingtable license was issued to this address.",
       "subscriptionSubject": "Your NothingTable Pro license",
       "subscription": "This license comes with your Pro subscription: each payment extends it, and it ends if the subscription ends. Cancel or change your card from the license page."
+    },
+    "student": {
+      "subject": "Your nothingtable student discount",
+      "intro": "Here is your student discount for NothingTable Pro.",
+      "code": "Your code:",
+      "discount": "Pro, {plans}: {discount}.",
+      "valid": "Valid until {date}, for one purchase.",
+      "button": "Use the code",
+      "link": "Or open this link:",
+      "trial": "The {days}-day free trial still comes first; the discount starts with the first payment after it.",
+      "again": "Still studying next year? Write to us again for a new code.",
+      "footer": "You received this email because you asked us for a nothingtable student discount."
     }
   },
   "legal": {

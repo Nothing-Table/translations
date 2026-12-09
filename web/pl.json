@@ -29,7 +29,8 @@
     "copyright": "© {year} nothingtable",
     "latest": "Najnowsza wersja",
     "refunds": "Zwroty",
-    "pricing": "Cennik"
+    "pricing": "Cennik",
+    "students": "Zniżka studencka"
   },
   "home": {
     "headline": "Zawsze wiesz, w której bazie danych jesteś.",
@@ -178,8 +179,17 @@
       "payQ": "Kto przyjmuje płatność?",
       "payA": "Paddle.com, nasz odsprzedawca i oficjalny sprzedawca (merchant of record). Paddle obsługuje płatności, podatki i faktury, dlatego obciążenie na wyciągu pochodzi od Paddle.",
       "switchQ": "Czy mogę zmienić plan z rocznego na miesięczny lub odwrotnie?",
-      "switchA": "Tak. Napisz na hello@nothingtable.com, a przeniesiemy cię od następnej płatności."
-    }
+      "switchA": "Tak. Napisz na hello@nothingtable.com, a przeniesiemy cię od następnej płatności.",
+      "studentQ": "Czy jest zniżka dla studentów?",
+      "studentA": "Tak, dla studentów z uczelnianym adresem e-mail: {discount} w {plans}. {link} wyjaśnia, jak ją uzyskać.",
+      "studentLink": "Strona zniżki studenckiej"
+    },
+    "studentLine": "Studenci dostają {discount} w {plans}.",
+    "studentLink": "Jak ją uzyskać",
+    "codeStudent": "Zniżka studencka: {discount}, zostanie naliczona przy płatności.",
+    "codeOtherPlan": "Twój kod studencki obowiązuje w {plans}.",
+    "codeGeneric": "Kod {code} zostanie zastosowany przy płatności.",
+    "codeUsedUp": "Kodu {code} nie można już użyć: został wykorzystany, wygasł albo został wyłączony."
   },
   "thanks": {
     "title": "Twoja licencja Pro jest w drodze",
@@ -189,6 +199,28 @@
     "step3": "Włącz Synchronizację dla połączeń, które chcesz mieć na innych komputerach.",
     "noEmail": "Po kilku minutach nadal nie ma e-maila? Sprawdź folder spamu albo zaloguj się tym samym adresem: klucz jest też w menedżerze licencji.",
     "signIn": "Zaloguj się"
+  },
+  "students": {
+    "title": "Zniżka studencka",
+    "metaDescription": "Studenci dostają {percent}% zniżki na NothingTable Pro. Napisz do nas z uczelnianego adresu e-mail, a wyślemy ci kod.",
+    "lead": "Jeśli studiujesz, Pro kosztuje mniej: {discount} w {plans}.",
+    "apply": "Wyślij e-mail z uczelnianego adresu na {email} z tematem „{subject}”.",
+    "next": "Sprawdzamy adres i odsyłamy jednorazowy kod ważny przez {days} dni. Za rok nadal studiujesz? Napisz do nas ponownie.",
+    "seePricing": "Zobacz cennik",
+    "off": "Zniżka studencka jest teraz niedostępna.",
+    "offHint": "Ceny Pro i bezpłatny okres próbny znajdziesz w cenniku.",
+    "discount": {
+      "firstYear": "{percent}% zniżki na pierwszy rok",
+      "firstMonth": "{percent}% zniżki na pierwszy miesiąc",
+      "firstPayment": "{percent}% zniżki na pierwszą płatność",
+      "payments": "{percent}% zniżki przy {n} pierwszych płatnościach",
+      "always": "{percent}% zniżki na każdą płatność przez cały czas trwania subskrypcji"
+    },
+    "plans": {
+      "yearly": "planie rocznym",
+      "monthly": "planie miesięcznym",
+      "both": "planie rocznym lub miesięcznym"
+    }
   },
   "promo": {
     "bandYearFirst": "Pierwszy rok Pro {percent}% taniej, do {date}.",
@@ -351,6 +383,18 @@
       "footer": "Otrzymujesz tę wiadomość, ponieważ na ten adres wydano licencję nothingtable.",
       "subscriptionSubject": "Twoja licencja NothingTable Pro",
       "subscription": "Ta licencja jest częścią subskrypcji Pro: każda płatność ją przedłuża, a gdy subskrypcja się kończy, licencja również wygasa. Subskrypcję możesz anulować lub zmienić kartę na stronie licencji."
+    },
+    "student": {
+      "subject": "Twoja zniżka studencka na nothingtable",
+      "intro": "Oto twoja zniżka studencka na NothingTable Pro.",
+      "code": "Twój kod:",
+      "discount": "Pro w {plans}: {discount}.",
+      "valid": "Kod jest ważny do {date} i działa przy jednym zakupie.",
+      "button": "Użyj kodu",
+      "link": "Albo otwórz ten link:",
+      "trial": "Najpierw i tak masz {days}-dniowy bezpłatny okres próbny; zniżka obowiązuje od pierwszej płatności po nim.",
+      "again": "Za rok nadal studiujesz? Napisz do nas ponownie po nowy kod.",
+      "footer": "Otrzymujesz tę wiadomość, ponieważ z tego adresu poproszono nas o zniżkę studencką na nothingtable."
     }
   },
   "legal": {

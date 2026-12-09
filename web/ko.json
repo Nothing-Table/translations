@@ -29,7 +29,8 @@
     "copyright": "© {year} nothingtable",
     "latest": "최신 버전",
     "refunds": "환불",
-    "pricing": "가격"
+    "pricing": "가격",
+    "students": "학생 할인"
   },
   "home": {
     "headline": "지금 어느 데이터베이스에 있는지 항상 알 수 있습니다.",
@@ -178,8 +179,17 @@
       "payQ": "결제는 누가 처리하나요?",
       "payA": "재판매자이자 공식 판매자(Merchant of Record)인 Paddle.com입니다. Paddle이 결제, 세금, 인보이스를 처리하므로 카드 명세서에는 Paddle 명의로 청구 내역이 표시됩니다.",
       "switchQ": "연간 플랜과 월간 플랜 간에 전환할 수 있나요?",
-      "switchA": "네. hello@nothingtable.com으로 연락 주시면 다음 결제부터 전환해 드립니다."
-    }
+      "switchA": "네. hello@nothingtable.com으로 연락 주시면 다음 결제부터 전환해 드립니다.",
+      "studentQ": "학생 할인이 있나요?",
+      "studentA": "네, 학교 이메일 주소가 있는 학생은 {plans}에서 {discount}을 받을 수 있습니다. 신청 방법은 {link}에서 확인하세요.",
+      "studentLink": "학생 할인 페이지"
+    },
+    "studentLine": "학생은 {plans}에서 {discount}을 받을 수 있습니다.",
+    "studentLink": "신청 방법",
+    "codeStudent": "학생 할인: {discount}, 결제 시 적용됩니다.",
+    "codeOtherPlan": "이 학생 코드는 {plans}용입니다.",
+    "codeGeneric": "{code} 코드는 결제 시 적용됩니다.",
+    "codeUsedUp": "{code} 코드는 더 이상 사용할 수 없습니다. 이미 사용되었거나, 만료되었거나, 비활성화되었습니다."
   },
   "thanks": {
     "title": "Pro 라이선스를 보내 드리고 있습니다",
@@ -189,6 +199,28 @@
     "step3": "다른 컴퓨터에서도 사용할 연결에서 동기화를 켜세요.",
     "noEmail": "몇 분이 지나도 이메일이 오지 않나요? 스팸 폴더를 확인하거나 같은 주소로 로그인하세요. 라이선스 관리자에서도 키를 확인할 수 있습니다.",
     "signIn": "로그인"
+  },
+  "students": {
+    "title": "학생 할인",
+    "metaDescription": "학생은 NothingTable Pro를 {percent}% 할인된 가격에 이용할 수 있습니다. 학교 이메일 주소로 연락 주시면 코드를 보내 드립니다.",
+    "lead": "학생이라면 Pro를 더 저렴하게 이용할 수 있습니다. {plans}에서 {discount}을 받으세요.",
+    "apply": "학교 이메일 주소에서 {email}에 메일을 보내세요. 제목은 “{subject}”로 적어 주세요.",
+    "next": "주소를 확인한 후 한 번만 사용할 수 있는 코드를 이메일로 보내 드립니다. 코드는 {days}일 동안 유효합니다. 내년에도 재학 중이라면 다시 연락 주세요.",
+    "seePricing": "가격 보기",
+    "off": "지금은 학생 할인을 이용할 수 없습니다.",
+    "offHint": "Pro 가격과 무료 체험은 가격 페이지에서 확인하세요.",
+    "discount": {
+      "firstYear": "첫해 {percent}% 할인",
+      "firstMonth": "첫 달 {percent}% 할인",
+      "firstPayment": "첫 결제 {percent}% 할인",
+      "payments": "첫 {n}회 결제 {percent}% 할인",
+      "always": "구독을 유지하는 동안 매 결제 {percent}% 할인"
+    },
+    "plans": {
+      "yearly": "연간 플랜",
+      "monthly": "월간 플랜",
+      "both": "연간 또는 월간 플랜"
+    }
   },
   "promo": {
     "bandYearFirst": "Pro 첫해 {percent}% 할인, {date}까지.",
@@ -351,6 +383,18 @@
       "footer": "이 주소로 nothingtable 라이선스가 발급되어 이 이메일을 보내 드렸습니다.",
       "subscriptionSubject": "NothingTable Pro 라이선스",
       "subscription": "이 라이선스는 Pro 구독에 포함되어 있습니다. 결제할 때마다 기간이 연장되며, 구독이 끝나면 라이선스도 종료됩니다. 해지하거나 카드를 변경하려면 라이선스 페이지를 이용하세요."
+    },
+    "student": {
+      "subject": "nothingtable 학생 할인",
+      "intro": "NothingTable Pro 학생 할인을 보내 드립니다.",
+      "code": "코드:",
+      "discount": "Pro, {plans}: {discount}.",
+      "valid": "{date}까지 유효하며, 한 번 구매에 사용할 수 있습니다.",
+      "button": "코드 사용하기",
+      "link": "또는 다음 링크를 여세요:",
+      "trial": "{days}일 무료 체험이 먼저 진행되고, 할인은 체험이 끝난 후 첫 결제부터 적용됩니다.",
+      "again": "내년에도 재학 중이라면 다시 연락 주세요. 새 코드를 보내 드립니다.",
+      "footer": "nothingtable 학생 할인을 요청하셔서 이 이메일을 보내 드렸습니다."
     }
   },
   "legal": {

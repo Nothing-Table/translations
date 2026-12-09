@@ -29,7 +29,8 @@
     "copyright": "© {year} nothingtable",
     "latest": "Neueste Version",
     "refunds": "Rückerstattung",
-    "pricing": "Preise"
+    "pricing": "Preise",
+    "students": "Studentenrabatt"
   },
   "home": {
     "headline": "Immer wissen, in welcher Datenbank Sie gerade sind.",
@@ -178,8 +179,17 @@
       "payQ": "Wer nimmt die Zahlung entgegen?",
       "payA": "Paddle.com, unser Wiederverkäufer und Merchant of Record. Paddle übernimmt Bezahlvorgang, Steuern und Rechnungen, daher stammt die Abbuchung auf Ihrer Abrechnung von Paddle.",
       "switchQ": "Kann ich zwischen jährlich und monatlich wechseln?",
-      "switchA": "Ja. Schreiben Sie an hello@nothingtable.com, und wir stellen Sie ab Ihrer nächsten Zahlung um."
-    }
+      "switchA": "Ja. Schreiben Sie an hello@nothingtable.com, und wir stellen Sie ab Ihrer nächsten Zahlung um.",
+      "studentQ": "Gibt es einen Studentenrabatt?",
+      "studentA": "Ja, für Studierende mit einer E-Mail-Adresse ihrer Hochschule: im {plans} {discount}. {link} erklärt, wie Sie ihn beantragen.",
+      "studentLink": "Die Seite zum Studentenrabatt"
+    },
+    "studentLine": "Studierende erhalten im {plans} {discount}.",
+    "studentLink": "So beantragen Sie den Rabatt",
+    "codeStudent": "Studentenrabatt: {discount}, wird beim Bezahlen abgezogen.",
+    "codeOtherPlan": "Ihr Studentencode gilt für den {plans}.",
+    "codeGeneric": "Der Code {code} wird beim Bezahlen eingelöst.",
+    "codeUsedUp": "Der Code {code} kann nicht mehr verwendet werden: Er wurde bereits eingelöst, ist abgelaufen oder wurde deaktiviert."
   },
   "thanks": {
     "title": "Ihre Pro-Lizenz ist unterwegs",
@@ -189,6 +199,28 @@
     "step3": "Schalten Sie „Sync“ für die Verbindungen ein, die Sie auf Ihren anderen Computern haben möchten.",
     "noEmail": "Nach ein paar Minuten noch keine E-Mail? Sehen Sie im Spam-Ordner nach oder melden Sie sich mit derselben Adresse an: Der Schlüssel steht auch in der Lizenzverwaltung.",
     "signIn": "Anmelden"
+  },
+  "students": {
+    "title": "Studentenrabatt",
+    "metaDescription": "Studierende erhalten {percent} % Rabatt auf NothingTable Pro. Schreiben Sie uns von der E-Mail-Adresse Ihrer Hochschule, und wir schicken Ihnen einen Code.",
+    "lead": "Wenn Sie studieren, kostet Pro weniger: im {plans} {discount}.",
+    "apply": "Senden Sie von der E-Mail-Adresse Ihrer Hochschule eine E-Mail mit dem Betreff „{subject}“ an {email}.",
+    "next": "Wir prüfen die Adresse und schicken Ihnen einen Code, der einmal funktioniert und {days} Tage gültig ist. Sie studieren im nächsten Jahr noch? Dann schreiben Sie uns wieder.",
+    "seePricing": "Preise ansehen",
+    "off": "Der Studentenrabatt ist zurzeit nicht verfügbar.",
+    "offHint": "Die Preise von Pro und die kostenlose Testphase finden Sie auf der Preisseite.",
+    "discount": {
+      "firstYear": "{percent} % Rabatt auf das erste Jahr",
+      "firstMonth": "{percent} % Rabatt auf den ersten Monat",
+      "firstPayment": "{percent} % Rabatt auf die erste Zahlung",
+      "payments": "{percent} % Rabatt auf die ersten {n} Zahlungen",
+      "always": "{percent} % Rabatt auf jede Zahlung, solange das Abo läuft"
+    },
+    "plans": {
+      "yearly": "Jahrestarif",
+      "monthly": "Monatstarif",
+      "both": "Jahres- oder Monatstarif"
+    }
   },
   "promo": {
     "bandYearFirst": "{percent} % Rabatt auf das erste Jahr Pro, bis zum {date}.",
@@ -351,6 +383,18 @@
       "footer": "Sie erhalten diese E-Mail, weil für diese Adresse eine nothingtable-Lizenz ausgestellt wurde.",
       "subscriptionSubject": "Ihre Lizenz für NothingTable Pro",
       "subscription": "Diese Lizenz gehört zu Ihrem Pro-Abo: Jede Zahlung verlängert sie, und sie endet, wenn das Abo endet. Kündigen oder die Karte ändern können Sie über die Lizenzseite."
+    },
+    "student": {
+      "subject": "Ihr Studentenrabatt für nothingtable",
+      "intro": "Hier ist Ihr Studentenrabatt für NothingTable Pro.",
+      "code": "Ihr Code:",
+      "discount": "Pro, {plans}: {discount}.",
+      "valid": "Gültig bis zum {date}, für einen einzigen Kauf.",
+      "button": "Code einlösen",
+      "link": "Oder öffnen Sie diesen Link:",
+      "trial": "Die {days}-tägige kostenlose Testphase kommt trotzdem zuerst; der Rabatt beginnt mit der ersten Zahlung danach.",
+      "again": "Sie studieren im nächsten Jahr noch? Schreiben Sie uns wieder, dann erhalten Sie einen neuen Code.",
+      "footer": "Sie erhalten diese E-Mail, weil Sie bei uns einen Studentenrabatt für nothingtable angefragt haben."
     }
   },
   "legal": {
